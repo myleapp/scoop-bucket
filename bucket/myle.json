@@ -1,0 +1,26 @@
+{
+    "version": "0.1.0",
+    "description": "Command-line tool for the Myle API",
+    "homepage": "https://developers.myleapp.fr/en/guides/cli",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/myleapp/api/releases/download/v0.1.0/myle-0.1.0-x86_64-pc-windows.zip",
+            "hash": "297c50c22305dc60b52f0edfd2d5216dc490cb4a4aaac0621f9413204345cbdb"
+        }
+    },
+    "bin": "myle.exe",
+    "checkver": {
+        "github": "https://github.com/myleapp/api"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/myleapp/api/releases/download/v$version/myle-$version-x86_64-pc-windows.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
